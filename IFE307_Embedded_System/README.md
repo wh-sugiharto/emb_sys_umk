@@ -35,7 +35,7 @@ Mata kuliah ini memberikan landasan teoritis sistem komputasi tertanam (*embedde
 | 9-10 | Debouncing, ADC, dan Sensor Suhu | [P09-10](./materi/P09-10_ADC_Sensor_Suhu/) |
 | 11-12 | Sensor Jarak dan Sensor Cahaya | [P12](./materi/P12_Sensor_Jarak_Cahaya/) |
 | 13 | Presentasi Konsep Proyek Akhir | [Proyek](./tugas/Proyek_Akhir/) |
-| 14 | Review Materi dan Persiapan UAS | [Proyek](./tugas/Proyek_Akhir/) |
+| 14 | Review Materi dan Kisi-Kisi UAS | [P14](./materi/P14_Review_UAS/) |
 | 15-16 | Evaluasi Akhir Semester (UAS Teori) | - |
 
 ---
