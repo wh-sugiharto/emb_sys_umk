@@ -1,19 +1,23 @@
-# Proyek Akhir: Demonstrasi Sistem Embedded
+# Pertemuan 13: Rancangan Proyek Akhir Sistem Embedded
 
-**Bobot:** 30% 
-**Mata Kuliah:** IFE307 Embedded System (Teori)
-
----
-
-## Keterangan
-
-- Sistem embedded berbasis Arduino
-- Minimal 1 sensor + 1 aktuator
-- Presentasi 10 menit/kelompok
-- Dinilai: fungsionalitas, kode, presentasi
+**Mata Kuliah:** IFE307 Embedded System (Teori)  
+**Dosen:** Dr. Ir. Wibowo Harry Sugiharto, S.Kom., M.Kom., IPP  
+**Bobot Nilai Akhir Teori:** 20%
 
 ---
 
-*File soal/panduan akan ditambahkan di sini.*
+## Materi Panduan
 
-← [Kembali ke IFE307](../)
+- [P13_Rancangan_Proyek_Akhir.pdf](./P13_Rancangan_Proyek_Akhir.pdf)
+
+---
+
+## Keterangan Rancangan
+
+- Alur rekayasa sistem embedded: identifikasi kebutuhan, blok diagram hardware dan jalur daya terpisah, flowchart operasional lengkap dengan *failsafe*, serta uji unit bertahap
+- Format wajib 5 bab dokumen rancangan: konsep, daftar dan justifikasi komponen, blok diagram + alokasi pin, flowchart lengkap, dan checklist ketercapaian sub-CPMK
+- Presentasi konsep 5 menit per kelompok dinilai berdasarkan penguasaan antarmuka (30%), kelayakan hardware dan daya (30%), kematangan flowchart (20%), serta kejelasan dan kerja tim (20%)
+
+---
+
+[Kembali ke IFE307](../../)
